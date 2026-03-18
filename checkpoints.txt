@@ -1,0 +1,26 @@
+What is the main goal of the Day 3 cloud data lake stage in the London Transport Data Engineering Project?
+
+
+Using aws and pyspark together. 
+It's great to see that you don't have to create a client, 
+you can use it directly with PySpark
+
+
+
+How does Day 3 connect to the work you completed on Day 1 and Day 2?
+It's more ad better. Now we can finally see how things are beginning to couple
+I really hope at some point we have weeks of projects where we don't have the answers already in the file
+
+Why did we organize the S3 bucket into raw, processed, and curated layers?
+Raw is the data without being cleaned
+Processed is the same as raw but clean (without redundancy and formatted)
+Curated is the data ready for reports.
+
+
+Why was it important to use all 10 raw files in the Day 3 cloud data engineering workflow?
+
+Then we were able to build up the reports completely curated.
+
+Why does Day 3 feel more like a real cloud data engineering project than the previous stages?
+
+because then we can deliver curated data
